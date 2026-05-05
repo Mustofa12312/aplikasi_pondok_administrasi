@@ -1,0 +1,16 @@
+cara menjalankan Aplikasi Pondok Pesantren via terminal 
+
+1. smpt > php artisan serve (sebelum menjalankan)
+composer install
+cp. env .example .env
+php artisan key:genarate
+php artisan migrate --seed
+php artisan serve --port=8001
+ 
+2.smp-apps-fe install dulu yang di perlukan 
+sudo npm install -g pnpm
+setelah semuanya terinstall:
+pnpm dev
+
+3. bank-santri php artisan serve --port=8001
+
